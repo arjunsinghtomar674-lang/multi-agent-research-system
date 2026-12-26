@@ -6,7 +6,7 @@ The system takes a research topic from the user, gathers relevant information fr
 
 ## 🚀 Live Application
 
-**Try the application here:** [Open Multi-Agent Research System](YOUR_STREAMLIT_APP_LINK)
+**Try the application here:** [Open Multi-Agent Research System](https://multi-agent-research-system-c.streamlit.app/)
 
 ## ✨ Features
 
