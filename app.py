@@ -1,5 +1,9 @@
-
 import streamlit as st
+import os
+
+os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+os.environ["TAVILY_API_KEY"] = st.secrets["TAVILY_API_KEY"]
+
 from pipeline2 import run_research_pipeline
 
 # Page configuration
