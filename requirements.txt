@@ -1,0 +1,41 @@
+
+# LLM and LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Agent Framework
+langgraph
+
+# Search Tool
+tavily-python
+
+# Web Scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment Variables
+python-dotenv
+
+# User Interface
+streamlit
+
+# Data Handling
+pandas
+
+# HTTP and Async Support
+httpx
+aiohttp
+
+# Output Formatting
+rich
+
+# Type Validation
+pydantic
+
+# URL Parsing and HTML Processing
+html5lib
+
+langchain-google-genai
